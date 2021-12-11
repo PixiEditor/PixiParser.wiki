@@ -1,3 +1,23 @@
+Namespace: `PixiEditor.PixiParser`
+
+Definition:
+```cs
+public partial class PixiParser
+```
+
+[Source Code](https://github.com/PixiEditor/PixiParser/blob/master/src/PixiParser/Parser/PixiParser.cs)
+ (Common) - PixiParser.cs
+
+[Source Code](https://github.com/PixiEditor/PixiParser/blob/master/src/PixiParser/Parser/PixiParser.Serialize.cs)
+ (Serializer) - PixiParser.Serialize.cs
+
+[Source Code](https://github.com/PixiEditor/PixiParser/blob/master/src/PixiParser/Parser/PixiParser.Deserialize.cs)
+ (Deserializer) - PixiParser.Deserialize.cs
+
+(PixiParser is split into three files, one for common stuff (currently only the file version), one for all the Serialize() method and one for all the Deserialize() methods)
+
+# Description
+
 The PixiParser class is responsible for serializing and parsing .pixi files
 
 # Example Usage
