@@ -12,8 +12,6 @@ The SerializableDocument class contains all information about a document like th
 
 [Source Code](https://github.com/PixiEditor/PixiParser/blob/master/src/PixiParser/Models/SerializableDocument.cs)
 
-# Example Usage
-
 # Properties
 
 `Version FileVersion` - The version of the file
