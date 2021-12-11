@@ -1,7 +1,7 @@
-Namespace: `PixiEditor.PixiParser`
-
 Definition:
 ```cs
+namespace PixiEditor.PixiParser;
+
 public partial class PixiParser
 ```
 
