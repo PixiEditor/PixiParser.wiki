@@ -1,7 +1,7 @@
-Namespace: `PixiEditor.Parser`
-
 Definition:
 ```cs
+namespace PixiEditor.Parser;
+
 [DataContract]
 public class SerializableDocument : IEnumerable<SerializableLayer>
 ```
