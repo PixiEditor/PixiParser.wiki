@@ -1,4 +1,6 @@
-# Example
+The PixiParser class is responsible for serializing and parsing .pixi files
+
+# Example Usage
 
 ```cs
 SerializableDocument document = PixiParser.Deserialize("./pixiFile.pixi");
@@ -8,7 +10,7 @@ SerializableDocument document = PixiParser.Deserialize("./pixiFile.pixi");
 PixiParser.Serialize(document, "./pixiFile.pixi");
 ```
 
-# Reference
+# Methods
 
 ## Serializing
 
