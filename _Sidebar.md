@@ -6,4 +6,4 @@
 
 # .pixi file
 
-[File Specifactions](File-Specifactions)
+[File Specifications](File-Specifications)
