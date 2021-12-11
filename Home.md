@@ -1,9 +1,9 @@
 Welcome to the PixiParser wiki!
 
-# Getting started
+## Reference
 
-- [(De)Serializing](./serializing)
+[PixiParser](pixiparser) 
 
-# .pixi File
+## .pixi file
 
-- [File specification](./fileSpecifactions)
+[File Specifications](File-Specifications)
