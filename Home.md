@@ -4,6 +4,10 @@ Welcome to the PixiParser wiki!
 
 [PixiParser](pixiparser) 
 
+[SerializableDocument](SerializableDocument)
+
+[SerializableLayer](SerializableLayer)
+
 ## .pixi file
 
 [File Specifications](File-Specifications)
